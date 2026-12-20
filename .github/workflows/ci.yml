@@ -22,3 +22,13 @@ jobs:
 
             - name: Run the tests
               run: python manage.py test
+
+    # deploy:
+    #       needs: test
+    #       runs-on: ubuntu-latest
+
+    #       steps:
+    #           - name: Deploy to Render
+    #             env:
+    #                 deploy_url: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+    #             run: curl -fsS "$deploy_url"
